@@ -6,15 +6,15 @@ Trabajo en la intersección entre supervisión operativa, Business Intelligence,
 
 ## Casos profesionales
 
-1. [Gestión de Cobranzas](https://nicoalderete.github.io/casos/gestion-cobranzas.html) — Gestión por ejecutivo, sincronización, consolidación y archivo.
-2. [Control de Flota e históricos](https://nicoalderete.github.io/casos/control-flota-datos.html) — Integración de fuentes, calidad de datos y memoria operativa.
-3. [Procesos entre equipos](https://nicoalderete.github.io/casos/procesos-entre-equipos.html) — Relevamiento, reglas y automatización aplicados a distintos circuitos.
-4. [Reporting ejecutivo semanal](https://nicoalderete.github.io/casos/reporting-ejecutivo.html) — Indicadores, contextos y prioridades para la dirección.
-5. [Business Intelligence & Analytics](https://nicoalderete.github.io/casos/business-intelligence.html) — Colección de cuatro casos profesionales: desempeño de operaciones, continuidad del cliente, bajas y permanencia, y analítica de atención.
+1. [Gestión de cobranzas](https://nicoalderete.github.io/casos/gestion-cobranzas.html) — Gestión por ejecutivo, sincronización, consolidación y archivo.
+2. [Reporting ejecutivo](https://nicoalderete.github.io/casos/reporting-ejecutivo.html) — Indicadores, contexto y prioridades para la dirección.
+3. [Gestión operativa y de equipos](https://nicoalderete.github.io/casos/sistema-gestion.html) — Supervisión compartida, coordinación entre áreas y seguimiento de acciones.
+4. [Business Intelligence](https://nicoalderete.github.io/casos/business-intelligence.html) — Cuatro casos: desempeño de operaciones, continuidad del cliente, bajas y permanencia, y analítica de atención.
+5. [Control de flota](https://nicoalderete.github.io/casos/control-flota-datos.html) — Integración de fuentes, calidad de datos e históricos.
+6. [Automatización de procesos](https://nicoalderete.github.io/casos/procesos-entre-equipos.html) — Relevamiento, reglas y automatización aplicados a distintos circuitos, incluido el [seguimiento de revisiones](https://nicoalderete.github.io/casos/automatizacion-revisiones.html).
+7. [Fleet Ops Center](https://nicoalderete.github.io/casos/fleet-ops-center.html) — Producto interno en desarrollo.
 
-Cada análisis desarrolla la pregunta de negocio, la intervención, decisiones metodológicas, definiciones de indicadores y entregables. Los ejemplos numéricos son ficticios y están identificados como tales. El caso de bajas conserva su URL original.
-
-Los casos anteriores de [Fleet Operations Center](https://nicoalderete.github.io/casos/fleet-ops-center.html), [sistema de gestión y seguimiento](https://nicoalderete.github.io/casos/sistema-gestion.html) y [revisiones](https://nicoalderete.github.io/casos/automatizacion-revisiones.html) se conservan como recorridos relacionados.
+Cada caso desarrolla el problema, la intervención, las decisiones de diseño o de análisis y los entregables. Los ejemplos numéricos son ficticios y están identificados como tales.
 
 ## Privacidad y precisión
 
