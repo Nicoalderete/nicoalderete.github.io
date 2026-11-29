@@ -114,7 +114,5 @@ thead th{font-size:13px;text-transform:none;letter-spacing:0;color:var(--muted)}
  .projects>.project:last-child:nth-child(3n+1) .tags{margin-top:0}
 }
 
-/* Sobre mí: herramientas agrupadas por uso */
-.tools-label{font-size:13px;font-weight:500;line-height:1.5;color:var(--muted);margin:0 0 12px}
-.tools-grid+.tools-label{margin-top:26px}
+/* Sobre mí: grilla de herramientas */
 @media(min-width:1101px){.tools-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
